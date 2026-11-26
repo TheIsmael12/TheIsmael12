@@ -43,12 +43,15 @@ propios y plataformas a medida para empresas de servicios, salud, inmobiliaria y
 🌐 [nextanalyzer.com](https://nextanalyzer.com)
 
 Agente de escritorio para Windows, macOS y Linux sobre **Wazuh**: vulnerabilidades con arreglo en un clic,
-bloqueo web por DNS, estado del hardware, acceso remoto y actualizaciones escalonadas. Panel de clientes,
-backoffice y API pública.
+bloqueo web por DNS, bloqueo de anuncios opcional, estado del hardware, acceso remoto y actualizaciones
+escalonadas. Panel de clientes, backoffice y API pública. **Ya en producción** en servidor propio con Docker y
+Caddy, desplegado desde GitHub Actions.
 
 `Electron` `Rust` `NestJS` `Next.js` `PostgreSQL` `Redis` `Wazuh` `GitHub Actions`
 
 ### 🖥️ NextRemote — escritorio remoto gratuito
+🌐 [nextremoteapp.com](https://nextremoteapp.com)
+
 Escritorio remoto para cualquiera, **gratis y financiado con aportaciones voluntarias**. El equipo recibe un
 código, quien está delante acepta o rechaza la conexión y a los equipos propios se entra con acceso
 desatendido. Las grabaciones se quedan siempre en el equipo de quien graba, nunca en nuestros servidores.
@@ -67,6 +70,38 @@ editables. Los frontales comparten un sistema de diseño propio, **@nextaura/ui*
 Storybook y publicado en GitHub Packages; CI en GitHub Actions y despliegue en Vercel.
 
 `Next.js` `NestJS` `TypeORM` `Socket.IO` `Storybook` `GitHub Actions` `Vercel`
+
+### 🎮 Leonida Wikis — guías de GTA VI
+🌐 [leonidawikis.com](https://leonidawikis.com)
+
+Wiki de GTA VI hecha por y para jugadores, en **cinco idiomas** (español, inglés, portugués, francés y alemán)
+con las URL traducidas. Cada dato lleva su fuente y se marca como confirmado solo con dos fuentes fiables:
+
+| Sección | Qué hay |
+| --- | --- |
+| [Mapa interactivo](https://leonidawikis.com/mapa) | Todos los puntos de interés de Leonida |
+| [Coleccionables](https://leonidawikis.com/coleccionables) | 974 coleccionables en 13 categorías, con ubicación y progreso |
+| [Cajas fuertes](https://leonidawikis.com/cajas-fuertes) | 57 cajas fuertes con su ubicación y código |
+| [Secretos](https://leonidawikis.com/secretos) y [trucos](https://leonidawikis.com/trucos) | 40 easter eggs y 61 trucos |
+| [Vehículos](https://leonidawikis.com/vehiculos) y [armas](https://leonidawikis.com/armas) | 160 vehículos y 182 armas |
+| [Fauna](https://leonidawikis.com/fauna) y [caza y pesca](https://leonidawikis.com/caza-y-pesca) | 117 animales y 57 fichas de caza y pesca |
+| [Trofeos](https://leonidawikis.com/trofeos) y [guías](https://leonidawikis.com/guias) | 55 trofeos y 21 guías paso a paso |
+| [Noticias](https://leonidawikis.com/noticias) y [parches](https://leonidawikis.com/parches) | Actualidad del juego y notas de cada parche |
+
+Buscador con imágenes, **Mi progreso** guardado en el navegador (exportable con un código), API JSON pública,
+SEO a fondo (todo estático, `hreflang`, JSON-LD, imagen Open Graph por página) y tema oscuro con los colores
+del juego.
+
+`Next.js` `next-intl` `TypeScript` `Sass` `Docker` `SEO`
+
+### 🚗 Cochalia — compraventa de coches *(en desarrollo)*
+📂 [github.com/Cochalia](https://github.com/Cochalia)
+
+Portal de coches de ocasión, km 0 y nuevos en España: anuncios gratis para particulares, suscripción para
+profesionales con **web de concesionario propia**, conectores con los portales del sector, chat con ofertas,
+búsquedas guardadas con aviso, alertas de bajada de precio y app móvil. Arquitectura de microservicios.
+
+`NestJS` `Fastify` `NATS JetStream` `PostgreSQL` `PostGIS` `Typesense` `Next.js` `Angular` `React Native`
 
 ## Plataformas para clientes
 
@@ -120,14 +155,16 @@ Webs para clientes (código privado):
 ## Investigación abierta
 
 ### 🔬 Simulador de cáncer de mama
-📂 [TheIsmael12/breast-cancer-abm](https://github.com/TheIsmael12/breast-cancer-abm)
+📂 [TheIsmael12/breast-cancer-abm](https://github.com/TheIsmael12/breast-cancer-abm) · ⬇️ [v1.0.0: aplicación, laboratorio y ejecutable](https://github.com/TheIsmael12/breast-cancer-abm/releases/tag/v1.0.0)
 
 Modelo por agentes del cáncer de mama y de células terapéuticas programables, hecho con IA
 (**Claude**, de Anthropic) y dirigido por mí. Cada idea se mide con varias semillas y criterios escritos antes
 de ejecutar, con bitácora pública de hallazgos y errores. El último avance explora tratar sin operar con ctDNA
-mensual y ablación guiada. Educativo y exploratorio, no sirve para decisiones médicas.
+mensual y ablación guiada. Desde la **v1.0.0** es una aplicación con simulación 2D/3D en vivo y un
+**laboratorio** para diseñar experimentos sin programar, con ejecutable para Windows. Educativo y
+exploratorio, no sirve para decisiones médicas.
 
-`Python` `Simulación por agentes` `Ciencia abierta` `MIT`
+`Python` `NiceGUI` `Simulación por agentes` `Ciencia abierta` `MIT`
 
 ## Código abierto
 
@@ -147,6 +184,7 @@ mensual y ablación guiada. Educativo y exploratorio, no sirve para decisiones m
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/NestJS-e0234e?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Angular-dd0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
   <img src="https://img.shields.io/badge/React_Native-20232a?style=flat-square&logo=react&logoColor=61dafb" alt="React Native" />
   <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
   <img src="https://img.shields.io/badge/Electron-47848f?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
@@ -162,6 +200,7 @@ mensual y ablación guiada. Educativo y exploratorio, no sirve para decisiones m
   <img src="https://img.shields.io/badge/Redis-dc382d?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
   <img src="https://img.shields.io/badge/TypeORM-fe0803?style=flat-square&logo=typeorm&logoColor=white" alt="TypeORM" />
   <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+  <img src="https://img.shields.io/badge/NATS-27aae1?style=flat-square&logo=natsdotio&logoColor=white" alt="NATS" />
   <img src="https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088ff?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/AWS-232f3e?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
@@ -184,6 +223,7 @@ página que cuenta qué es cada repositorio y con qué está hecho.
 | [**NextAura-ES**](https://github.com/NextAura-ES) | NextAura, NextAnalyzer y NextRemote | `nextaura` · `nextaura-api` · `nextaura-web` · `nextaura-intranet` · `nextaura-ui` · `nextaura-roundcube` · `nextanalyzer` · `nextremote` |
 | [**Imora-ES**](https://github.com/Imora-ES) | Imora | `imora` · `imora-api` · `imora-intranet` · `imora-web` · `imora-app-vecinos` · `imora-app-empleados` · `imora-roundcube` |
 | [**SaludEnRuta**](https://github.com/SaludEnRuta) | SERAD — Salud en Ruta | `serad` · `serad-api` · `serad-intranet` · `serad-landing` · `serad-roundcube` |
+| [**Cochalia**](https://github.com/Cochalia) | Cochalia | `cochalia-docs` · `cochalia-api` · `cochalia-web` · `cochalia-backoffice` · `cochalia-app` |
 | [**RLST-ES**](https://github.com/RLST-ES) | RLST | `rlst` |
 | [**Vertice-ES**](https://github.com/Vertice-ES) | Vértice Gestión Empresarial | `verticegestion-web` · `vertice-roundcube` |
 
